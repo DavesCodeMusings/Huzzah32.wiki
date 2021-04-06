@@ -16,13 +16,13 @@ The Adafruit instructions break it down into three steps:
 
 No offense, but there's more of the web page devoted to soldering the headers than there is to configuring the Arduino IDE. So here are my instructions. (Remember, this is Windows 10 only.)
 
-Find the ESP32 Board Manager URL
+**Find the ESP32 Board Manager URL**
 1. Visit the Expressif Arduino repository to find their [Installation instructions using Arduino IDE Boards Manager](https://github.com/espressif/arduino-esp32/blob/master/docs/arduino-ide/boards_manager.md)
 2. Find the two links ending in package_esp32_index.json and package_esp32_dev_index.json.
 3. Decide if you want stable or cutting edge development and copy that link. (Personally, I went for stable since this is my first ESP32 board.)
 4. Copy the appropriate link.
 
-Configure Arduino Board Manager to use the ESP32 URL
+**Configure Arduino Board Manager to use the ESP32 URL**
 1. Open the Arduino IDE and verify the version is 1.8 or later.
 2. Click File > Preferences.
 3. On the Settings tab, look for the field labeled, "Additional Board Manager URLs".
@@ -30,7 +30,7 @@ Configure Arduino Board Manager to use the ESP32 URL
 
 Skip the SiLabs CP2104 step. I was able to make a connection without installing any additional drivers.
 
-Install ESP32 through Board Manager
+**Install ESP32 through Board Manager**
 1. In the Arduino IDE, click Tools, Board, Boards Manager.
 2. Type "ESP32" the Filter your search... field.
 3. Find the "esp32 by Espressif Systems" entry and click install.
