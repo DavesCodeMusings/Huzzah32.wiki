@@ -53,7 +53,7 @@ WiFi Scan done
  	4: BusinessGuest (-81)*
 ```
 
-As far as I can tell, that means it's working.
+I tried entering a number for one of the networks hoping it might ask my to enter connection credentials and attach, but no such luck. But, as far as I can tell, everything is working.
 
 # Next Steps
 This is as far as I've gotten with the Huzzah32. My goal is to get the thing attached to my network and communicating with an [MQTT](https://en.wikipedia.org/wiki/MQTT) broker for purposes of home automation. Perhaps a thermistor tucked into my basement chest freezer or a combustible gas detector near the furnace and water heater.
