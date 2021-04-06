@@ -28,7 +28,7 @@ No offense, but there's more of the web page devoted to soldering the headers th
 3. On the Settings tab, look for the field labeled, "Additional Board Manager URLs".
 4. Paste in the link copied from the Expressif GitHub site and click OK.
 
-Skip the SiLabs CP2104 step. I was able to make a connection without installing any additional drivers.
+**Skip the SiLabs CP2104 step. I was able to make a connection without installing any additional drivers.**
 
 **Install ESP32 through Board Manager**
 1. In the Arduino IDE, click Tools, Board, Boards Manager.
