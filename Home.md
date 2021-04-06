@@ -63,9 +63,9 @@ One of the easiest sketches I've found to start with is called HelloServer. All 
 hello from esp32!
 ```
 
-It's not difficult to imagine taking this HelloServer sketch and enhancing it by reading some input pins on the Huzzah32 and reporting their status along with the hello message.
+It's not difficult to imagine taking this HelloServer sketch and enhancing it by reading some input pins on the Huzzah32 and reporting their status along with the hello message. A photodetector on an ADC input could report the level of light in the room. 
 ```
-hello from esp32! You left the lights on.
+hello from esp32! You left the lights on!
 ```
 
 # Next Steps
