@@ -47,10 +47,10 @@ Straight out of the box, my board came loaded with some sort of Wifi scanning sk
 WiFi scan start
 WiFi Scan done
 4 networks found
-	1: myfi (-50)*
-	2: yourfi (-58)*
+	1: MyFi (-50)*
+	2: YourFi (-58)*
 	3: Neighbor-Mesh (-81)*
-	4: BusinessGuest (-81)*
+ 	4: BusinessGuest (-81)*
 ```
 
 # Next Steps
