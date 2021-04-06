@@ -32,7 +32,7 @@ No offense, but there's more of the web page devoted to soldering the headers th
 
 **Install ESP32 through Board Manager**
 1. In the Arduino IDE, click Tools, Board, Boards Manager.
-2. Type "ESP32" the Filter your search... field.
+2. Type "ESP32" the _Filter your search..._ field.
 3. Find the "esp32 by Espressif Systems" entry and click install.
 
 # Okay, now what?
