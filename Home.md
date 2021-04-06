@@ -58,7 +58,7 @@ I tried entering a number for one of the networks hoping it might ask my to ente
 # Example Sketches
 I figured out the default Huzzah32 sketch is called WiFiScan and it's available in the Arduino IDE under File > Examples and a heading of Examples of Adafruit ESP32 Feather. There are quite a few example sketches to explore.
 
-One of the easiest sketches I've found to start with is called HelloServer. All you have to do is replace the "..." values for ssid and password (use values appropriate for your WiFi access point) and upload it. Start the Arduino serial manager to see the IP address the ESP was given. Once you know the IP, open a browser with http://<IPADDRESS> to connect and see the Hello message.  
+One of the easiest sketches I've found to start with is called HelloServer. All you have to do is replace the "..." values for ssid and password (use values appropriate for your WiFi access point) and upload it. Start the Arduino serial manager to see the IP address the ESP was given. Once you know the IP, open a browser with http://*IP_ADDRESS* to connect and see the Hello message.  
 
 # Next Steps
 This is as far as I've gotten with the Huzzah32. My goal is to get the thing attached to my network and communicating with an [MQTT](https://en.wikipedia.org/wiki/MQTT) broker for purposes of home automation. Perhaps a thermistor tucked into my basement chest freezer or a combustible gas detector near the furnace and water heater.
