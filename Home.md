@@ -68,6 +68,14 @@ It's not difficult to imagine taking this HelloServer sketch and enhancing it by
 hello from esp32! You left the lights on!
 ```
 
+Or maybe some machine friendly JSON output.
+```
+{
+  "msg": "hello",
+  "lightIsOn": true
+}
+```
+
 # Next Steps
 My ultimate goal is to get the thing attached to my network and communicating with an [MQTT](https://en.wikipedia.org/wiki/MQTT) broker for purposes of home automation. Perhaps a thermistor tucked into my basement chest freezer or a carbon monoxide / combustible gas detector near the furnace and water heater.
 
