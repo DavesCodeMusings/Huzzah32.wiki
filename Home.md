@@ -69,6 +69,8 @@ hello from esp32! You left the lights on!
 ```
 
 # Next Steps
-This is as far as I've gotten with the Huzzah32. My goal is to get the thing attached to my network and communicating with an [MQTT](https://en.wikipedia.org/wiki/MQTT) broker for purposes of home automation. Perhaps a thermistor tucked into my basement chest freezer or a combustible gas detector near the furnace and water heater.
+My ultimate goal is to get the thing attached to my network and communicating with an [MQTT](https://en.wikipedia.org/wiki/MQTT) broker for purposes of home automation. Perhaps a thermistor tucked into my basement chest freezer or a carbon monoxide / combustible gas detector near the furnace and water heater.
 
-As I start writing sketches, I will upload them into the GitHub repository. Until then, hopefully this page was helpful for getting things set up.
+So far, I've found an [MQTT example at iotdesignpro.com](https://www.iotdesignpro.com/projects/how-to-connect-esp32-mqtt-broker) that uses the [PubSubClient library](https://www.arduino.cc/reference/en/libraries/pubsubclient/) take input from the serial monitor and publish it to a broker. It also will display any incoming MQTT data as serial text. After modifying the #define macros for my network setup, I was able to publish a test to my Mosquitto MQTT, receive it in Home Assistant, and send a reply.
+
+As I start writing my own sketches, I will upload them into my GitHub repository. Until then, hopefully this page was helpful for getting things set up.
