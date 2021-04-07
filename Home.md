@@ -73,4 +73,6 @@ My ultimate goal is to get the thing attached to my network and communicating wi
 
 So far, I've found an [MQTT example at iotdesignpro.com](https://www.iotdesignpro.com/projects/how-to-connect-esp32-mqtt-broker) that uses the [PubSubClient library](https://www.arduino.cc/reference/en/libraries/pubsubclient/) take input from the serial monitor and publish it to a broker. It also will display any incoming MQTT data as serial text. After modifying the #define macros for my network setup, I was able to publish a test to my Mosquitto MQTT, receive it in Home Assistant, and send a reply.
 
+Here is a [screenshot of that interaction](images/ESP32-HomeAssistant-MQTT.png) with Home Assistant on the left and the Arduino serial monitor on the right. Home Assistant publishes Hello World! and I publish a response by typing it in the serial monitor input field and clicking Send.
+
 As I start writing my own sketches, I will upload them into my GitHub repository. Until then, hopefully this page was helpful for getting things set up.
